@@ -1,0 +1,9 @@
+Roboflow se dataset zip download karein (format: YOLOv11 ya YOLOv8),
+phir zip ko is folder ke andar extract karein. Maslan:
+
+    datasets/bags/data.yaml
+    datasets/bags/train/
+    datasets/bags/valid/
+
+Phir sirf:  python train.py
+(train.py khud datasets/ ke andar data.yaml dhoond leta hai)
